@@ -20,6 +20,7 @@ Code navigation is supported for the following languages:
 - Java
 - JavaScript
 - Lua
+- OCaml
 - PHP
 - Protocol Buffers
 - Python
